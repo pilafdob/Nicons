@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.7
+
+- Show icons in the File Explorer and tag pane again in Obsidian 1.16.
+
 ## 1.4.6
 
 - Expose a versioned API so compatible plugins can search Nicons icons and stage file or folder icon overrides for user approval.
