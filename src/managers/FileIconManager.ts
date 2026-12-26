@@ -40,7 +40,7 @@ export default class FileIconManager extends IconManager {
 		if (leaf.getViewState().type !== 'file-explorer') return;
 
 		this.stopMutationObserver(this.containerEl);
-		// Obsidian 1.16 moved this container into .view-content, so don't require a direct child.
+		// In Obsidian 1.16.2 this container sits inside .view-content, so don't require a direct child.
 		this.containerEl = leaf.view.containerEl.find('.nav-files-container');
 		this.setMutationsObserver(this.containerEl, {
 			subtree: true,
